@@ -480,3 +480,25 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+# ==========================================
+# Frontend (React + TypeScript + Vite)
+# ==========================================
+
+# Build output
+dist/
+dist-ssr/
+
+# Local environment files
+.env.*
+!.env.example
+
+# Local configuration
+*.local
+
+# Frontend logs
+yarn-error.log*
+lerna-debug.log*
+
+# Frontend tooling
+*.sw?
